@@ -1,0 +1,85 @@
+/* ─── 페이지 ─── */
+.page { flex:1; display:flex; flex-direction:column; overflow:hidden; padding:20px 24px; }
+.contentCard { flex:1; display:flex; flex-direction:column; background:#fff; border:1px solid #e8e8e8; border-radius:12px; box-shadow:0 2px 16px rgba(80,80,140,.06); overflow:hidden; }
+.cardHead { padding:16px 20px; border-bottom:1px solid #e8e8e8; flex-shrink:0; display:flex; align-items:center; justify-content:space-between; }
+.breadcrumb { font-size:11px; color:#b0b0b0; }
+.breadcrumb b { color:#f7941d; font-weight:600; }
+.cardTitle { font-size:14px; font-weight:700; color:#1a1b2e; margin-top:3px; }
+.cardBody { flex:1; padding:24px 32px; overflow-y:auto; display:flex; flex-direction:column; }
+
+/* ─── 스텝 인디케이터 ─── */
+.stepIndicator { display:flex; align-items:center; margin-bottom:28px; flex-shrink:0; }
+.step { display:flex; align-items:center; gap:8px; }
+.stepCircle { width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; flex-shrink:0; }
+.stepCircle.done { background:#059669; color:#fff; }
+.stepCircle.current { background:#f7941d; color:#fff; }
+.stepCircle.pending { background:#f5f5f5; color:#b0b0b0; border:1px solid #e0e0e0; }
+.stepLabel { font-size:12px; font-weight:500; color:#3a3a5c; }
+.stepLabel.pending { color:#b0b0b0; }
+.stepLine { flex:1; height:1px; background:#e0e0e0; margin:0 8px; min-width:40px; }
+.stepLine.done { background:#059669; }
+
+/* ─── Step 1: 카드 선택 ─── */
+.typeCards { display:flex; gap:16px; margin-bottom:24px; }
+.typeCard { flex:1; border:2px solid #e8e8e8; border-radius:12px; padding:24px 20px; cursor:pointer; text-align:center; transition:all .15s; background:#fff; }
+.typeCard:hover { border-color:#f7941d; background:#fff9f5; }
+.typeCard.selected { border-color:#f7941d; background:#fff9f5; box-shadow:0 0 0 3px rgba(247,148,29,.1); }
+.typeCardIcon { font-size:28px; color:#b0b0b0; margin-bottom:12px; transition:color .15s; }
+.typeCard.selected .typeCardIcon { color:#f7941d; }
+.typeCardTitle { font-size:14px; font-weight:700; color:#1a1b2e; margin-bottom:6px; }
+.typeCardDesc { font-size:12px; color:#999; line-height:1.5; }
+
+/* ─── Step 2: 폼 ─── */
+.formSection { max-width:560px; }
+.formRow { display:flex; align-items:flex-start; gap:12px; margin-bottom:14px; }
+.formLabel { font-size:12px; color:#606080; width:130px; flex-shrink:0; text-align:right; padding-top:7px; }
+.req { color:#f7941d; }
+.formInput { flex:1; height:32px; border:1px solid #e0e0e0; border-radius:7px; padding:0 10px; font-size:12px; font-family:'Noto Sans KR',sans-serif; color:#3a3a5c; outline:none; }
+.formInput:focus { border-color:#f7941d; }
+.formSelect { flex:1; height:32px; border:1px solid #e0e0e0; border-radius:7px; padding:0 10px; font-size:12px; font-family:'Noto Sans KR',sans-serif; color:#3a3a5c; outline:none; background:#fff; }
+.formSelect:focus { border-color:#f7941d; }
+.formTextarea { flex:1; min-height:80px; border:1px solid #e0e0e0; border-radius:7px; padding:8px 10px; font-size:12px; font-family:'Noto Sans KR',sans-serif; color:#3a3a5c; outline:none; resize:vertical; }
+.formTextarea:focus { border-color:#f7941d; }
+.charCount { font-size:11px; color:#b0b0b0; margin-top:3px; }
+
+/* 긴급 체크박스 */
+.urgentRow { display:flex; align-items:center; gap:8px; padding:10px 14px; background:#fefce8; border:1px solid #fef08a; border-radius:8px; margin-bottom:14px; cursor:pointer; }
+.urgentRow input { accent-color:#f7941d; width:15px; height:15px; cursor:pointer; }
+.urgentRow label { font-size:12px; color:#854d0e; font-weight:600; cursor:pointer; display:flex; align-items:center; gap:5px; }
+
+/* SoD 경고 배너 */
+.warnBanner { display:flex; align-items:flex-start; gap:10px; padding:10px 14px; background:#fff4e6; border:1px solid #fed7aa; border-radius:8px; margin-bottom:14px; }
+.warnBanner i { color:#e07800; margin-top:1px; flex-shrink:0; }
+.warnBannerText { font-size:12px; color:#92400e; line-height:1.5; }
+
+/* ─── Step 3: 요약 박스 ─── */
+.summaryBox { background:#f8f8f8; border:1px solid #e8e8e8; border-radius:10px; padding:16px 18px; margin-bottom:14px; }
+.summaryTitle { font-size:12px; font-weight:700; color:#606080; margin-bottom:12px; display:flex; align-items:center; gap:6px; }
+.summaryRow { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid #f0f0f0; font-size:12px; }
+.summaryRow:last-child { border-bottom:none; }
+.summaryKey { color:#999; width:120px; flex-shrink:0; }
+.summaryVal { color:#1a1b2e; font-weight:500; }
+
+/* ─── 버튼 ─── */
+.btn { height:32px; padding:0 18px; border-radius:7px; border:none; font-size:12px; font-family:'Noto Sans KR',sans-serif; cursor:pointer; display:flex; align-items:center; gap:5px; transition:background .12s; white-space:nowrap; font-weight:600; }
+.btnPrimary { background:#f7941d; color:#fff; }
+.btnPrimary:hover { background:#d97706; }
+.btnOutline { background:#fff; color:#606080; border:1px solid #e0e0e0; font-weight:400; }
+.btnOutline:hover { background:#f5f5f5; }
+
+.footerBtns { display:flex; justify-content:flex-end; gap:8px; margin-top:20px; padding-top:16px; border-top:1px solid #f5f5f5; flex-shrink:0; }
+
+/* ─── 태그 ─── */
+.tag { display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border-radius:10px; font-size:11px; font-weight:600; }
+.tagGreen { background:#ecfdf5; color:#059669; }
+.tagRed { background:#fef2f2; color:#dc2626; }
+.tagOrange { background:#fff4e6; color:#e07800; }
+.tagGray { background:#f5f5f5; color:#606080; }
+.tagCritical { background:#fdf2f8; color:#9d174d; }
+
+/* ─── 성공 화면 ─── */
+.successWrap { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:40px; text-align:center; }
+.successIcon { width:64px; height:64px; border-radius:50%; background:#ecfdf5; color:#059669; font-size:28px; display:flex; align-items:center; justify-content:center; margin:0 auto 16px; }
+.successTitle { font-size:18px; font-weight:700; color:#1a1b2e; margin-bottom:8px; }
+.successDesc { font-size:13px; color:#787878; line-height:1.6; margin-bottom:24px; }
+.successReqId { font-size:14px; font-weight:700; color:#f7941d; background:#fff4e6; padding:8px 20px; border-radius:8px; display:inline-block; margin-bottom:24px; }

@@ -1,0 +1,57 @@
+:root {
+  --orange: #f7941d;
+  --orange-dark: #d97706;
+  --orange-light: #fff4e6;
+  --orange-icon: #ffe0b2;
+  --text-dark: #1a1b2e;
+  --text-body: #3a3a5c;
+  --text-muted: #606080;
+  --text-light: #999999;
+  --text-lighter: #a0a0a0;
+  --text-placeholder: #b0b0b0;
+  --border: #e8e8e8;
+  --border-light: #eeeeee;
+  --bg-page: #f5f5f5;
+  --bg-hover: #f5f5f5;
+  --bg-open: #ebebeb;
+  --bg-input: #f5f5f5;
+  --bg-card: #ffffff;
+  --bg-table-head: #f8f8f8;
+  --tag-green-bg: #ecfdf5;
+  --tag-green-txt: #059669;
+  --tag-red-bg: #fef2f2;
+  --tag-red-txt: #dc2626;
+  --tag-orange-bg: #fff4e6;
+  --tag-orange-txt: #e07800;
+  --tag-blue-bg: #eff6ff;
+  --tag-blue-txt: #2563eb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+input, select, textarea, button {
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 13px;
+  background: var(--bg-page);
+  height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+}
+
+/* ─── 스크롤바 전역 ─── */
+*::-webkit-scrollbar { width: 6px; height: 6px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background: #e0e0e0; border-radius: 3px; }
+*::-webkit-scrollbar-thumb:hover { background: #c8c8c8; }
+* { scrollbar-width: thin; scrollbar-color: #e0e0e0 transparent; }

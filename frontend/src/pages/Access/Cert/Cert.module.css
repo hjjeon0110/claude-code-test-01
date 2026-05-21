@@ -1,0 +1,70 @@
+/* ─── 페이지 ─── */
+.page { flex:1; display:flex; flex-direction:column; overflow:hidden; padding:20px 24px; }
+.contentCard { flex:1; display:flex; flex-direction:column; background:#fff; border:1px solid #e8e8e8; border-radius:12px; box-shadow:0 2px 16px rgba(80,80,140,.06); overflow:hidden; }
+.cardHead { padding:16px 20px; border-bottom:1px solid #e8e8e8; flex-shrink:0; display:flex; align-items:center; justify-content:space-between; }
+.breadcrumb { font-size:11px; color:#b0b0b0; }
+.breadcrumb b { color:#f7941d; font-weight:600; }
+.cardTitle { font-size:14px; font-weight:700; color:#1a1b2e; margin-top:3px; }
+.cardBody { flex:1; padding:16px 20px; overflow-y:auto; display:flex; flex-direction:column; }
+
+/* ─── KPI ─── */
+.kpiRow { display:flex; gap:16px; margin-bottom:20px; flex-shrink:0; }
+.kpiCard { flex:1; background:#fff; border:1px solid #e8e8e8; border-radius:10px; padding:16px 20px; box-shadow:0 1px 4px rgba(0,0,0,.04); }
+.kpiLabel { font-size:11px; color:#999; margin-bottom:6px; }
+.kpiValue { font-size:24px; font-weight:700; color:#1a1b2e; }
+.kpiSub { font-size:11px; color:#b0b0b0; margin-top:4px; }
+.kpiActive .kpiValue { color:#f7941d; }
+.kpiDone .kpiValue { color:#059669; }
+.kpiPending .kpiValue { color:#dc2626; }
+
+/* ─── 버튼 ─── */
+.btn { height:30px; padding:0 14px; border-radius:7px; border:none; font-size:12px; font-family:'Noto Sans KR',sans-serif; cursor:pointer; display:flex; align-items:center; gap:5px; transition:background .12s; white-space:nowrap; font-weight:600; }
+.btnPrimary { background:#f7941d; color:#fff; }
+.btnPrimary:hover { background:#d97706; }
+.btnOutline { background:#fff; color:#606080; border:1px solid #e0e0e0; font-weight:400; }
+.btnOutline:hover { background:#f5f5f5; }
+
+/* ─── 캠페인 그리드 ─── */
+.sectionHead { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; flex-shrink:0; }
+.sectionTitle { font-size:13px; font-weight:700; color:#1a1b2e; }
+
+.campaignGrid { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+.campaignCard { background:#fff; border:1px solid #e8e8e8; border-radius:12px; padding:20px; box-shadow:0 2px 8px rgba(0,0,0,.04); transition:box-shadow .15s; }
+.campaignCard:hover { box-shadow:0 4px 16px rgba(0,0,0,.08); }
+.campaignHeader { display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; }
+.campaignName { font-size:14px; font-weight:700; color:#1a1b2e; }
+.campaignMeta { display:grid; grid-template-columns:1fr 1fr; gap:6px 16px; margin-bottom:14px; }
+.campaignMetaItem { font-size:12px; color:#787878; display:flex; gap:6px; }
+.campaignMetaItem b { color:#3a3a5c; font-weight:500; }
+.campaignProgress { margin-bottom:12px; }
+.campaignProgressLabel { display:flex; justify-content:space-between; font-size:11px; color:#787878; margin-bottom:4px; }
+.progressWrap { background:#f5f5f5; border-radius:4px; height:8px; overflow:hidden; }
+.progressBar { height:100%; border-radius:4px; background:#f7941d; transition:width .3s; }
+.progressBarGreen { background:#059669; }
+.campaignFooter { display:flex; align-items:center; justify-content:space-between; }
+.deadlineSoon { font-size:11px; color:#e07800; font-weight:600; display:flex; align-items:center; gap:4px; }
+.deadlineOk { font-size:11px; color:#999; display:flex; align-items:center; gap:4px; }
+.deadlineDone { font-size:11px; color:#059669; display:flex; align-items:center; gap:4px; }
+
+/* ─── 태그 ─── */
+.tag { display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:20px; font-size:11px; font-weight:600; white-space:nowrap; }
+.tagGreen { background:#ecfdf5; color:#059669; }
+.tagOrange { background:#fff4e6; color:#e07800; }
+.tagGray { background:#f5f5f5; color:#606080; }
+
+/* ─── 모달 ─── */
+.modalOverlay { position:fixed; inset:0; background:rgba(0,0,0,.4); z-index:1000; display:flex; align-items:center; justify-content:center; }
+.modalBox { background:#fff; border-radius:12px; padding:24px; min-width:480px; max-width:560px; box-shadow:0 8px 32px rgba(0,0,0,.15); max-height:90vh; overflow-y:auto; }
+.modalTitle { font-size:15px; font-weight:700; color:#1a1b2e; margin-bottom:20px; display:flex; align-items:center; gap:8px; }
+.formRow { display:flex; align-items:flex-start; gap:12px; margin-bottom:14px; }
+.formLabel { font-size:12px; color:#606080; width:110px; flex-shrink:0; text-align:right; padding-top:7px; }
+.req { color:#f7941d; }
+.formInput { flex:1; height:32px; border:1px solid #e0e0e0; border-radius:7px; padding:0 10px; font-size:12px; font-family:'Noto Sans KR',sans-serif; color:#3a3a5c; outline:none; }
+.formInput:focus { border-color:#f7941d; }
+.formSelect { flex:1; height:32px; border:1px solid #e0e0e0; border-radius:7px; padding:0 10px; font-size:12px; font-family:'Noto Sans KR',sans-serif; color:#3a3a5c; outline:none; background:#fff; }
+.formSelect:focus { border-color:#f7941d; }
+.formTextarea { flex:1; min-height:72px; border:1px solid #e0e0e0; border-radius:7px; padding:8px 10px; font-size:12px; font-family:'Noto Sans KR',sans-serif; color:#3a3a5c; outline:none; resize:vertical; }
+.formTextarea:focus { border-color:#f7941d; }
+.dateRange { flex:1; display:flex; align-items:center; gap:6px; }
+.dateSep { color:#c0c0c0; font-size:12px; }
+.modalFooter { display:flex; justify-content:flex-end; gap:8px; margin-top:20px; padding-top:16px; border-top:1px solid #f5f5f5; }

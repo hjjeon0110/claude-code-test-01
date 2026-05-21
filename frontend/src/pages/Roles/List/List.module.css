@@ -1,0 +1,640 @@
+﻿/* ─── 페이지 ─── */
+
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 20px 24px;
+}
+
+.contentCard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(80, 80, 140, 0.06);
+  overflow: hidden;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e8e8e8;
+  flex-shrink: 0;
+}
+
+.breadcrumb {
+  font-size: 11px;
+  color: #b0b0b0;
+}
+
+.breadcrumb b {
+  color: #f7941d;
+  font-weight: 600;
+}
+
+.cardTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1b2e;
+  margin-top: 3px;
+}
+
+.cardBody {
+  flex: 1;
+  padding: 16px 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── 검색 ─── */
+
+.searchWrap {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #f8f8f8;
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  flex-shrink: 0;
+}
+
+.sLabel {
+  font-size: 12px;
+  color: #787878;
+  white-space: nowrap;
+}
+
+.sInput {
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 7px;
+  font-size: 12px;
+  font-family: 'Noto Sans KR', sans-serif;
+  background: #fff;
+  color: #3a3a5c;
+  outline: none;
+  transition: border 0.12s;
+}
+
+.sInput:focus {
+  border-color: #f7941d;
+}
+
+/* ─── 버튼 ─── */
+
+.btn {
+  height: 30px;
+  padding: 0 14px;
+  border-radius: 7px;
+  border: none;
+  font-size: 12px;
+  font-family: 'Noto Sans KR', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.12s;
+  white-space: nowrap;
+}
+
+.btnPrimary {
+  background: #f7941d;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btnPrimary:hover {
+  background: #d97706;
+}
+
+.btnOutline {
+  background: #fff;
+  color: #606080;
+  border: 1px solid #e0e0e0;
+}
+
+.btnOutline:hover {
+  background: #f5f5f5;
+}
+
+.btnDanger {
+  background: #fff;
+  color: #dc2626;
+  border: 1px solid #fca5a5;
+}
+
+.btnDanger:hover {
+  background: #fef2f2;
+}
+
+/* ─── 결과 행 ─── */
+
+.resultRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.resultInfo {
+  font-size: 12px;
+  color: #999999;
+}
+
+.resultInfo strong {
+  color: #1a1b2e;
+  font-weight: 700;
+}
+
+.actionGroup {
+  display: flex;
+  gap: 6px;
+}
+
+/* ─── 메인 영역 ─── */
+
+.mainArea {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  gap: 16px;
+}
+
+.tableArea {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── 테이블 ─── */
+
+.tblWrap {
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.tbl th {
+  background: #f8f8f8;
+  color: #787878;
+  padding: 9px 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 11px;
+  border-bottom: 1px solid #eeeeee;
+  white-space: nowrap;
+}
+
+.tbl td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #f5f5f5;
+  color: #3a3a5c;
+  vertical-align: middle;
+}
+
+.tbl tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tbl tbody tr:hover td {
+  background: #fafafa;
+}
+
+.tbl tbody tr.selected td {
+  background: #fff9f0;
+}
+
+.tbl tbody tr {
+  cursor: pointer;
+}
+
+.roleId {
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 11px;
+  color: #606080;
+}
+
+.empty {
+  text-align: center;
+  color: #b0b0b0;
+  padding: 32px 0 !important;
+}
+
+/* ─── 태그 ─── */
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.tagGreen  { background: #ecfdf5; color: #059669; }
+.tagRed    { background: #fef2f2; color: #dc2626; }
+.tagOrange { background: #fff4e6; color: #e07800; }
+.tagBlue   { background: #eff6ff; color: #2563eb; }
+.tagPurple { background: #f5f3ff; color: #7c3aed; }
+.tagGray   { background: #f5f5f5; color: #606080; }
+
+.tagRiskLow      { background: #ecfdf5; color: #059669; }
+.tagRiskMedium   { background: #fff4e6; color: #e07800; }
+.tagRiskHigh     { background: #fef2f2; color: #dc2626; }
+.tagRiskCritical { background: #fdf2f8; color: #9d174d; }
+
+/* ─── SoD 경고 ─── */
+
+.sodWarn {
+  color: #e07800;
+  font-size: 12px;
+}
+
+/* ─── 액션 버튼 ─── */
+
+.actBtn {
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 5px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  color: #606080;
+  font-size: 11px;
+  font-family: 'Noto Sans KR', sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.actBtn:hover {
+  background: #f5f5f5;
+}
+
+/* ─── 페이지네이션 ─── */
+
+.paging {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.pagingInfo {
+  font-size: 11px;
+  color: #a0a0a0;
+}
+
+.pagingGroup {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pg {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid #e8e8e8;
+  background: #fff;
+  color: #787878;
+  font-size: 11px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.1s;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+.pg:hover:not(:disabled):not(.pgOn) {
+  background: #f5f5f5;
+  border-color: #d0d0d0;
+}
+
+.pg:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pgOn {
+  background: #f7941d;
+  border-color: #f7941d;
+  color: #fff;
+  font-weight: 700;
+}
+
+.pagingSize {
+  font-size: 11px;
+  color: #a0a0a0;
+}
+
+/* ─── 드로어 ─── */
+
+.drawer {
+  width: 300px;
+  flex-shrink: 0;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-self: flex-start;
+  max-height: 100%;
+  overflow-y: auto;
+}
+
+.drawerHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e8e8e8;
+  background: #fafafa;
+  flex-shrink: 0;
+}
+
+.drawerTitle {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1a1b2e;
+}
+
+.drawerClose {
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #b0b0b0;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.drawerClose:hover {
+  background: #f0f0f0;
+  color: #606080;
+}
+
+.drawerHero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 16px 16px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.drawerShieldIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(247, 148, 29, 0.12);
+  color: #f7941d;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.drawerHeroName {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1b2e;
+  text-align: center;
+}
+
+.drawerHeroId {
+  font-size: 11px;
+  color: #b0b0b0;
+  margin-top: 3px;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+.drawerSection {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.drawerSectionTitle {
+  font-size: 11px;
+  font-weight: 700;
+  color: #b0b0b0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.drawerRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 7px;
+  font-size: 12px;
+}
+
+.drawerKey {
+  width: 90px;
+  flex-shrink: 0;
+  color: #a0a0a0;
+  font-size: 11px;
+  padding-top: 1px;
+}
+
+.drawerVal {
+  flex: 1;
+  color: #3a3a5c;
+  word-break: break-all;
+  font-size: 12px;
+}
+
+.sodOk {
+  color: #059669;
+  font-size: 12px;
+}
+
+.sodWarnText {
+  color: #e07800;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.entitlementList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entitlementItem {
+  font-size: 11px;
+  color: #606080;
+  font-family: 'Noto Sans KR', sans-serif;
+  padding: 2px 0;
+}
+
+.drawerLinkBtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #f7941d;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 0;
+  font-family: 'Noto Sans KR', sans-serif;
+  font-weight: 600;
+}
+
+.drawerLinkBtn:hover {
+  color: #d97706;
+}
+
+.drawerFooter {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  border-top: 1px solid #e8e8e8;
+  background: #fafafa;
+}
+
+/* ─── 모달 ─── */
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modalBox {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  min-width: 480px;
+  max-width: 560px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.modalTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1b2e;
+  margin-bottom: 20px;
+}
+
+.formRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.formLabel {
+  font-size: 12px;
+  color: #606080;
+  width: 110px;
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.required {
+  color: #f7941d;
+}
+
+.formInput {
+  flex: 1;
+  height: 32px;
+  border: 1px solid #e0e0e0;
+  border-radius: 7px;
+  padding: 0 10px;
+  font-size: 12px;
+  font-family: 'Noto Sans KR', sans-serif;
+  color: #3a3a5c;
+  outline: none;
+}
+
+.formInput:focus {
+  border-color: #f7941d;
+}
+
+.formSelect {
+  flex: 1;
+  height: 32px;
+  border: 1px solid #e0e0e0;
+  border-radius: 7px;
+  padding: 0 10px;
+  font-size: 12px;
+  font-family: 'Noto Sans KR', sans-serif;
+  color: #3a3a5c;
+  outline: none;
+  background: #fff;
+}
+
+.formSelect:focus {
+  border-color: #f7941d;
+}
+
+.formTextarea {
+  flex: 1;
+  border: 1px solid #e0e0e0;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-family: 'Noto Sans KR', sans-serif;
+  color: #3a3a5c;
+  outline: none;
+  resize: vertical;
+  min-height: 60px;
+}
+
+.formTextarea:focus {
+  border-color: #f7941d;
+}
+
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #f5f5f5;
+}

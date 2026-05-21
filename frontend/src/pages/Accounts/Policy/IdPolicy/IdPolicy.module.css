@@ -1,0 +1,231 @@
+/* ─── 페이지 ─── */
+
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 20px 24px;
+}
+
+.contentCard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(80, 80, 140, 0.06);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e8e8e8;
+  flex-shrink: 0;
+}
+
+.breadcrumb {
+  font-size: 11px;
+  color: #b0b0b0;
+}
+
+.breadcrumb b {
+  color: #f7941d;
+  font-weight: 600;
+}
+
+.cardTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1b2e;
+  margin-top: 3px;
+}
+
+.cardBody {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+/* ─── 정책 카드 ─── */
+
+.policyCard {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 640px;
+  margin-bottom: 16px;
+}
+
+.formSection {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.formSection:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a1b2e;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.sectionTitle i {
+  color: #f7941d;
+  font-size: 12px;
+}
+
+.formRow {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #fafafa;
+}
+
+.formRow:last-child {
+  border-bottom: none;
+}
+
+.formLabel {
+  width: 180px;
+  font-size: 12px;
+  color: #606080;
+  flex-shrink: 0;
+}
+
+.formControl {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #3a3a5c;
+}
+
+.numInput {
+  width: 64px;
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 7px;
+  font-size: 12px;
+  font-family: 'Noto Sans KR', sans-serif;
+  color: #3a3a5c;
+  outline: none;
+  text-align: center;
+}
+
+.numInput:focus {
+  border-color: #f7941d;
+}
+
+.unit {
+  font-size: 12px;
+  color: #a0a0a0;
+}
+
+/* ─── 라디오/체크박스 ─── */
+
+.radioGroup {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.radioItem {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #3a3a5c;
+  cursor: pointer;
+  user-select: none;
+}
+
+.radioItem input[type="radio"],
+.radioItem input[type="checkbox"] {
+  accent-color: #f7941d;
+  cursor: pointer;
+}
+
+/* ─── 미리보기 ─── */
+
+.previewBox {
+  background: #f8f8f8;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.previewTitle {
+  font-size: 11px;
+  font-weight: 700;
+  color: #b0b0b0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.previewItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #3a3a5c;
+  padding: 3px 0;
+}
+
+.previewIcon {
+  color: #059669;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+/* ─── 하단 버튼 ─── */
+
+.footerRow {
+  display: flex;
+  justify-content: flex-end;
+  max-width: 640px;
+}
+
+.btn {
+  height: 32px;
+  padding: 0 20px;
+  border-radius: 7px;
+  border: none;
+  font-size: 12px;
+  font-family: 'Noto Sans KR', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.12s;
+  font-weight: 600;
+}
+
+.btnPrimary {
+  background: #f7941d;
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background: #d97706;
+}

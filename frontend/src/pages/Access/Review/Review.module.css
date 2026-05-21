@@ -1,0 +1,74 @@
+/* ─── 페이지 ─── */
+.page { flex:1; display:flex; flex-direction:column; overflow:hidden; padding:20px 24px; }
+.contentCard { flex:1; display:flex; flex-direction:column; background:#fff; border:1px solid #e8e8e8; border-radius:12px; box-shadow:0 2px 16px rgba(80,80,140,.06); overflow:hidden; }
+.cardHead { padding:16px 20px; border-bottom:1px solid #e8e8e8; flex-shrink:0; display:flex; align-items:center; justify-content:space-between; }
+.breadcrumb { font-size:11px; color:#b0b0b0; }
+.breadcrumb b { color:#f7941d; font-weight:600; }
+.cardTitle { font-size:14px; font-weight:700; color:#1a1b2e; margin-top:3px; }
+
+/* ─── 탭 ─── */
+.tabBar { display:flex; gap:2px; padding:0 20px; border-bottom:1px solid #e8e8e8; flex-shrink:0; background:#fff; }
+.tabBtn { padding:10px 16px; font-size:12px; color:#999; cursor:pointer; border-bottom:2px solid transparent; background:none; border-top:none; border-left:none; border-right:none; font-family:'Noto Sans KR',sans-serif; transition:all .12s; white-space:nowrap; }
+.tabBtn.active { color:#f7941d; border-bottom-color:#f7941d; font-weight:600; }
+.tabCount { display:inline-flex; align-items:center; justify-content:center; min-width:18px; height:18px; padding:0 4px; border-radius:9px; font-size:10px; font-weight:700; margin-left:5px; }
+.tabCountOrange { background:#f7941d; color:#fff; }
+.tabCountGreen { background:#059669; color:#fff; }
+.tabCountGray { background:#e0e0e0; color:#787878; }
+
+/* ─── 바디 ─── */
+.cardBody { flex:1; padding:16px 20px; overflow-y:auto; display:flex; flex-direction:column; }
+
+/* ─── 액션 행 ─── */
+.actionRow { display:flex; align-items:center; gap:8px; margin-bottom:12px; flex-shrink:0; }
+.resultInfo { font-size:12px; color:#999; margin-left:auto; }
+.resultInfo strong { color:#1a1b2e; font-weight:700; }
+
+/* ─── 버튼 ─── */
+.btn { height:30px; padding:0 14px; border-radius:7px; border:none; font-size:12px; font-family:'Noto Sans KR',sans-serif; cursor:pointer; display:flex; align-items:center; gap:5px; transition:background .12s; white-space:nowrap; }
+.btn:disabled { opacity:.4; cursor:not-allowed; }
+.btnPrimary { background:#f7941d; color:#fff; font-weight:600; }
+.btnPrimary:hover:not(:disabled) { background:#d97706; }
+.btnOutline { background:#fff; color:#606080; border:1px solid #e0e0e0; }
+.btnOutline:hover:not(:disabled) { background:#f5f5f5; }
+.btnGreen { background:#059669; color:#fff; font-weight:600; }
+.btnGreen:hover:not(:disabled) { background:#047857; }
+.btnDanger { background:#fff; color:#dc2626; border:1px solid #fca5a5; }
+.btnDanger:hover:not(:disabled) { background:#fef2f2; }
+.btnSm { height:26px; padding:0 10px; font-size:11px; }
+
+/* ─── 테이블 ─── */
+.tblWrap { border:1px solid #eeeeee; border-radius:10px; overflow:hidden; flex-shrink:0; }
+.tbl { width:100%; border-collapse:collapse; font-size:12px; }
+.tbl th { background:#f8f8f8; color:#787878; padding:9px 12px; font-size:11px; font-weight:600; border-bottom:1px solid #eeeeee; text-align:left; white-space:nowrap; }
+.tbl td { padding:9px 12px; border-bottom:1px solid #f5f5f5; color:#3a3a5c; vertical-align:middle; }
+.tbl tbody tr:last-child td { border-bottom:none; }
+.tbl tbody tr:hover td { background:#fafafa; }
+.empty { text-align:center; color:#b0b0b0; padding:32px 0 !important; }
+
+/* ─── 태그 ─── */
+.tag { display:inline-flex; align-items:center; gap:4px; padding:3px 9px; border-radius:20px; font-size:11px; font-weight:600; white-space:nowrap; }
+.tagGreen { background:#ecfdf5; color:#059669; }
+.tagRed { background:#fef2f2; color:#dc2626; }
+.tagOrange { background:#fff4e6; color:#e07800; }
+.tagBlue { background:#eff6ff; color:#2563eb; }
+.tagGray { background:#f5f5f5; color:#606080; }
+.tagCritical { background:#fdf2f8; color:#9d174d; }
+
+/* 처리 결과 배지 */
+.certifiedBadge { color:#059669; font-size:11px; display:inline-flex; align-items:center; gap:4px; font-weight:600; }
+.revokedBadge { color:#dc2626; font-size:11px; display:inline-flex; align-items:center; gap:4px; font-weight:600; }
+.exceptedBadge { color:#7c3aed; font-size:11px; display:inline-flex; align-items:center; gap:4px; font-weight:600; }
+
+/* ─── 모달 ─── */
+.modalOverlay { position:fixed; inset:0; background:rgba(0,0,0,.4); z-index:1000; display:flex; align-items:center; justify-content:center; }
+.modalBox { background:#fff; border-radius:12px; padding:24px; min-width:460px; max-width:540px; box-shadow:0 8px 32px rgba(0,0,0,.15); max-height:90vh; overflow-y:auto; }
+.modalTitle { font-size:15px; font-weight:700; color:#1a1b2e; margin-bottom:8px; display:flex; align-items:center; gap:8px; }
+.modalDesc { font-size:12px; color:#787878; margin-bottom:16px; line-height:1.5; }
+.formRow { display:flex; align-items:flex-start; gap:12px; margin-bottom:14px; }
+.formLabel { font-size:12px; color:#606080; width:100px; flex-shrink:0; text-align:right; padding-top:7px; }
+.req { color:#f7941d; }
+.formInput { flex:1; height:32px; border:1px solid #e0e0e0; border-radius:7px; padding:0 10px; font-size:12px; font-family:'Noto Sans KR',sans-serif; color:#3a3a5c; outline:none; }
+.formInput:focus { border-color:#f7941d; }
+.formTextarea { flex:1; min-height:80px; border:1px solid #e0e0e0; border-radius:7px; padding:8px 10px; font-size:12px; font-family:'Noto Sans KR',sans-serif; color:#3a3a5c; outline:none; resize:vertical; }
+.formTextarea:focus { border-color:#f7941d; }
+.modalFooter { display:flex; justify-content:flex-end; gap:8px; margin-top:20px; padding-top:16px; border-top:1px solid #f5f5f5; }
